@@ -35,6 +35,8 @@ Initial results show that the need to import wheat appears to be closely linked 
 
 Further analysis that could be conducted:
 - Tercile plots for three regions (then composite SST and geopotential height plots for extremes)
+  - SST composites for Jan-Mar (ENSO) and Aug-Dec (IOD)
+  - Z500 anomaly composites for MAM, JJA, SON (SAM)
 - Bumper years / very wet years (is very wet bad)?
 - Rainfall deficit plots?
 - Ask Rebecca about yield data (and where in space is most of the yield).
