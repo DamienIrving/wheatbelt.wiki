@@ -42,6 +42,14 @@ Further analysis that could be conducted:
 - Ask Rebecca about yield data (and where in space is most of the yield).
 - Limit composites to rainy part of the year?
 
+## Group discussion (January 2021)
+
+- Do the synchronicity analysis with quintiles (or even smaller segmentation).
+- Add sequencing analysis: e.g. what is the probability of dry followed by dry again (drought mission would be interested in this type of analysis).
+- Add a storm track metric to the composite analysis (maybe eddy kinetic energy, or a daily 500-1000 hPa thickness threshold for storm activity)
+- Rebecca can get grain yield data for each state a long way back in time
+- Submit to a journal like [Agricultural and Forest Meteorology](https://www.journals.elsevier.com/agricultural-and-forest-meteorology), [International Journal of Biometeorology](https://www.springer.com/journal/484) or [Global Change Biology](https://onlinelibrary.wiley.com/journal/13652486)
+
 ## Other thoughts
 
 We could possibly produce a weighted average rainfall, which each grid point is weighted by the density of dryland cropping (for instance) in that grid point. Data about the predominant land use across Australia can be found at: https://doi.org/10.25814/aqjw-rq15
