@@ -13,6 +13,8 @@ The growing season is Apr - Nov. Perhaps I should look to see if my results chan
 
 ## Introduction
 
+In Australia wheat yield variability is largely explained by precipitation variability as the wheat is grown under rainfed conditions.
+
 - What do we know about the relationship between rain and grain yield in Australia?
   - Rain is the major driver of interannual variability
 - Is it relevant to mention what the relationship is between rain and other crops?
