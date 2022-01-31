@@ -55,3 +55,5 @@ Further analysis that could be conducted:
 We could possibly produce a weighted average rainfall, which each grid point is weighted by the density of dryland cropping (for instance) in that grid point. Data about the predominant land use across Australia can be found at: https://doi.org/10.25814/aqjw-rq15
 
 It might be worth trying to find data on grain imports and/or total grain yields. The [ABARES data page](https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/data) might have the yields. [IndexMundi](https://www.indexmundi.com/agriculture/?country=au&commodity=wheat&graph=imports) has imports data but I'm not sure how accurate they are because they have non-zero values for many years (although 2019 is a huge outlier).  
+
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3/jul2021-jun2026/access-and-downloads/digital-boundary-files
