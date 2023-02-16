@@ -42,13 +42,21 @@ Further analysis that could be conducted:
 - Ask Rebecca about yield data (and where in space is most of the yield).
 - Limit composites to rainy part of the year?
 
-## Group discussion (January 2021)
+## Group discussion (January 2022)
 
 - Do the synchronicity analysis with quintiles (or even smaller segmentation).
 - Add sequencing analysis: e.g. what is the probability of dry followed by dry again (drought mission would be interested in this type of analysis).
 - Add a storm track metric to the composite analysis (maybe eddy kinetic energy, or a daily 500-1000 hPa thickness threshold for storm activity)
 - Rebecca can get grain yield data for each state a long way back in time
 - Submit to a journal like [Agricultural and Forest Meteorology](https://www.journals.elsevier.com/agricultural-and-forest-meteorology), [International Journal of Biometeorology](https://www.springer.com/journal/484) or [Global Change Biology](https://onlinelibrary.wiley.com/journal/13652486)
+
+## Email correspondence with Rebecca Darbyshire (January 2022)
+
+Rebecca provided yield data that could be used to look at the relationship between rainfall and wheat yield (see `/data`).
+She made the following comments:
+- "I would suggest the analysis be conducted in terms of t/ha (I haven’t calculated these but obviously straight forward)."
+- "There is an ‘issue’ with using long-term data as changes to farming techniques, varieties etc have improved efficiencies through time. An option to get around this is to detrend the data (precedence attached) but I’m not sure how that works with your analyses. So let’s see how it goes as is before introducing more complexity."
+- An example paper is [Nicholls (1997)](https://www.nature.com/articles/387484a0)
 
 ## Other thoughts
 
